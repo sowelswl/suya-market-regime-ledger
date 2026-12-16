@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0",
+  "sequence": 66,
+  "previous_commitment": "sha256:7c8bee46712998d836b5f86e3067f12d5421ccf95e586e81a8d12dcd2d5c255d",
+  "source": "signal_db.public.jq_time_series_signal_daily:ret_trend_lev_ma_5level_calendar@3.2#98bc3197708958de:IC.CFE",
+  "as_of_trade_date": "2026-12-09",
+  "prediction_horizon": "next_trading_session",
+  "committed_at": "2026-12-09T20:10:13+08:00",
+  "source_generated_at": "2026-12-09T03:05:08.359Z",
+  "signal_level": 2,
+  "signal_label": "强多",
+  "nonce": "3ecaf3e1e91532fd1ad2ff6f2715253e8bfdebc0b0a8a69a0c9a75367085a974"
+}
