@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0",
+  "sequence": 72,
+  "previous_commitment": "sha256:85d30a0993c7049d7c65e8eb56b1ee10bdf6973a7ae39e41fc03addc742eeed2",
+  "source": "signal_db.public.jq_time_series_signal_daily:ret_trend_lev_ma_5level_calendar@3.2#98bc3197708958de:IC.CFE",
+  "as_of_trade_date": "2026-12-17",
+  "prediction_horizon": "next_trading_session",
+  "committed_at": "2026-12-17T20:10:11+08:00",
+  "source_generated_at": "2026-12-17T03:05:10.643Z",
+  "reveal_after_observations": 5,
+  "algorithm": "SHA-256",
+  "canonicalization": "RFC8785-JCS",
+  "commitment": "sha256:d9670c90eed9a6832f3224dbaea9f9e0cdbb093d81dd5c9e36de0ce0cf61496d"
+}
