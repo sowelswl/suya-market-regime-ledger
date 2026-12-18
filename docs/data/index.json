@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T20:10:11+08:00",
+  "generated_at": "2026-12-18T20:10:11+08:00",
   "source_repository": "https://github.com/sowelswl/suya-market-regime-ledger",
   "privacy": {
     "public_signal_window": 20,
@@ -10,7 +10,7 @@
   "historical_evaluation": {
     "schema_version": "1.0",
     "policy_version": "1.2.0",
-    "generated_at": "2026-12-17T12:10:14.754Z",
+    "generated_at": "2026-12-18T12:10:14.115Z",
     "methodology": "next_trading_session_direction",
     "retrospective": true,
     "privacy": {
@@ -20,74 +20,74 @@
     },
     "scope": {
       "first_signal_date": "2015-04-17",
-      "last_evaluated_signal_date": "2026-12-16",
-      "observations": 2837
+      "last_evaluated_signal_date": "2026-12-17",
+      "observations": 2838
     },
     "evaluation_windows": [
       {
         "key": "all",
         "label": "完整历史",
         "start_date": "2015-04-17",
-        "end_date": "2026-12-16",
-        "observations": 2837,
+        "end_date": "2026-12-17",
+        "observations": 2838,
         "benchmarks": {
           "csi500": {
             "label": "中证500",
             "role": "primary",
-            "observations": 2837,
+            "observations": 2838,
             "direction_hits": 1509,
-            "direction_hit_rate": 0.53189989,
-            "mean_next_day_return": 0.00006247,
-            "mean_directional_return": 0.00131386,
-            "median_next_day_return": 0.00058343
+            "direction_hit_rate": 0.53171247,
+            "mean_next_day_return": 0.00005931,
+            "mean_directional_return": 0.00131025,
+            "median_next_day_return": 0.00057949
           },
           "hs300": {
             "label": "沪深300",
             "role": "secondary",
-            "observations": 2837,
+            "observations": 2838,
             "direction_hits": 1487,
-            "direction_hit_rate": 0.52414522,
-            "mean_next_day_return": 0.00004013,
-            "mean_directional_return": 0.00099512,
-            "median_next_day_return": 0.00018191
+            "direction_hit_rate": 0.52396054,
+            "mean_next_day_return": 0.00003996,
+            "mean_directional_return": 0.00099461,
+            "median_next_day_return": 0.00017817
           },
           "csi1000": {
             "label": "中证1000",
             "role": "secondary",
-            "observations": 2837,
+            "observations": 2838,
             "direction_hits": 1499,
-            "direction_hit_rate": 0.52837504,
-            "mean_next_day_return": 0.00000401,
-            "mean_directional_return": 0.00141862,
-            "median_next_day_return": 0.00086168
+            "direction_hit_rate": 0.52818887,
+            "mean_next_day_return": -1.4e-7,
+            "mean_directional_return": 0.00141397,
+            "median_next_day_return": 0.00084812
           },
           "csi2000": {
             "label": "中证2000",
             "role": "secondary",
-            "observations": 2837,
+            "observations": 2838,
             "direction_hits": 1535,
-            "direction_hit_rate": 0.5410645,
-            "mean_next_day_return": 0.00017137,
-            "mean_directional_return": 0.00139378,
-            "median_next_day_return": 0.00144503
+            "direction_hit_rate": 0.54087385,
+            "mean_next_day_return": 0.00016849,
+            "mean_directional_return": 0.00139046,
+            "median_next_day_return": 0.00142622
           },
           "sse_composite": {
             "label": "上证指数",
             "role": "secondary",
-            "observations": 2837,
-            "direction_hits": 1492,
-            "direction_hit_rate": 0.52590765,
-            "mean_next_day_return": 0.00001678,
-            "mean_directional_return": 0.00094343,
-            "median_next_day_return": 0.00043986
+            "observations": 2838,
+            "direction_hits": 1493,
+            "direction_hit_rate": 0.5260747,
+            "mean_next_day_return": 0.00001714,
+            "mean_directional_return": 0.00094346,
+            "median_next_day_return": 0.00044228
           }
         }
       },
       {
         "key": "three_months",
         "label": "近 3 个月",
-        "start_date": "2026-09-16",
-        "end_date": "2026-12-16",
+        "start_date": "2026-09-17",
+        "end_date": "2026-12-17",
         "observations": 60,
         "benchmarks": {
           "csi500": {
@@ -96,8 +96,8 @@
             "observations": 60,
             "direction_hits": 28,
             "direction_hit_rate": 0.46666667,
-            "mean_next_day_return": -0.00247243,
-            "mean_directional_return": -0.00040749,
+            "mean_next_day_return": -0.00255939,
+            "mean_directional_return": -0.00049446,
             "median_next_day_return": -0.00247606
           },
           "hs300": {
@@ -106,9 +106,9 @@
             "observations": 60,
             "direction_hits": 29,
             "direction_hit_rate": 0.48333333,
-            "mean_next_day_return": -0.00186719,
-            "mean_directional_return": -0.0007148,
-            "median_next_day_return": -0.00117655
+            "mean_next_day_return": -0.00180007,
+            "mean_directional_return": -0.00064767,
+            "median_next_day_return": -0.00075252
           },
           "csi1000": {
             "label": "中证1000",
@@ -116,37 +116,37 @@
             "observations": 60,
             "direction_hits": 28,
             "direction_hit_rate": 0.46666667,
-            "mean_next_day_return": -0.00307006,
-            "mean_directional_return": -0.00083574,
+            "mean_next_day_return": -0.0031816,
+            "mean_directional_return": -0.00094728,
             "median_next_day_return": -0.00174413
           },
           "csi2000": {
             "label": "中证2000",
             "role": "secondary",
             "observations": 60,
-            "direction_hits": 31,
-            "direction_hit_rate": 0.51666667,
-            "mean_next_day_return": -0.00270623,
-            "mean_directional_return": -0.00061905,
-            "median_next_day_return": -0.00035813
+            "direction_hits": 30,
+            "direction_hit_rate": 0.5,
+            "mean_next_day_return": -0.00285906,
+            "mean_directional_return": -0.00077187,
+            "median_next_day_return": -0.00208657
           },
           "sse_composite": {
             "label": "上证指数",
             "role": "secondary",
             "observations": 60,
-            "direction_hits": 29,
-            "direction_hit_rate": 0.48333333,
-            "mean_next_day_return": -0.00117677,
-            "mean_directional_return": -0.00040219,
-            "median_next_day_return": -0.0011308
+            "direction_hits": 30,
+            "direction_hit_rate": 0.5,
+            "mean_next_day_return": -0.00109119,
+            "mean_directional_return": -0.00031661,
+            "median_next_day_return": -0.00045088
           }
         }
       },
       {
         "key": "one_month",
         "label": "近 1 个月",
-        "start_date": "2026-11-16",
-        "end_date": "2026-12-16",
+        "start_date": "2026-11-17",
+        "end_date": "2026-12-17",
         "observations": 23,
         "benchmarks": {
           "csi500": {
@@ -155,9 +155,9 @@
             "observations": 23,
             "direction_hits": 10,
             "direction_hit_rate": 0.43478261,
-            "mean_next_day_return": 0.00189826,
-            "mean_directional_return": 0.00053761,
-            "median_next_day_return": -0.00225021
+            "mean_next_day_return": 0.00160802,
+            "mean_directional_return": 0.00024737,
+            "median_next_day_return": -0.00270191
           },
           "hs300": {
             "label": "沪深300",
@@ -165,9 +165,9 @@
             "observations": 23,
             "direction_hits": 9,
             "direction_hit_rate": 0.39130435,
-            "mean_next_day_return": 0.00019512,
-            "mean_directional_return": 0.00008996,
-            "median_next_day_return": -0.0006658
+            "mean_next_day_return": 0.00021157,
+            "mean_directional_return": 0.00010641,
+            "median_next_day_return": -0.00046086
           },
           "csi1000": {
             "label": "中证1000",
@@ -175,8 +175,8 @@
             "observations": 23,
             "direction_hits": 10,
             "direction_hit_rate": 0.43478261,
-            "mean_next_day_return": 0.00065963,
-            "mean_directional_return": -0.00022365,
+            "mean_next_day_return": 0.00065684,
+            "mean_directional_return": -0.00022644,
             "median_next_day_return": -0.00175222
           },
           "csi2000": {
@@ -185,19 +185,19 @@
             "observations": 23,
             "direction_hits": 11,
             "direction_hit_rate": 0.47826087,
-            "mean_next_day_return": 0.00006686,
-            "mean_directional_return": -0.00070016,
+            "mean_next_day_return": 0.0004921,
+            "mean_directional_return": -0.00027492,
             "median_next_day_return": -0.00055434
           },
           "sse_composite": {
             "label": "上证指数",
             "role": "secondary",
             "observations": 23,
-            "direction_hits": 10,
-            "direction_hit_rate": 0.43478261,
-            "mean_next_day_return": 0.0002218,
-            "mean_directional_return": 0.00034228,
-            "median_next_day_return": -0.0012419
+            "direction_hits": 11,
+            "direction_hit_rate": 0.47826087,
+            "mean_next_day_return": 0.00048341,
+            "mean_directional_return": 0.00060389,
+            "median_next_day_return": -0.0010197
           }
         }
       }
@@ -206,7 +206,7 @@
       "signal_source": "signal_db.public.jq_time_series_signal_daily:ret_trend_lev_ma_5level_calendar@3.2#98bc3197708958de:IC.CFE",
       "market_return_source": "aistk.public.micro_timing_final_tail_hold_dates:csi500_return,hs300_return;cn_stock_db.public.cn_stock_index_price_daily_wind:000001.SH,000852.SH,932000.CSI",
       "algorithm": "sha256",
-      "sha256": "69c09c512f533cf2180c38670905408c068c03fecc6ea61cc14ce20e03899d39",
+      "sha256": "7de3901949ee1aa80e2967e34e2443699c39417fa321192dc4fce0616f24abc3",
       "raw_rows_public": false
     },
     "benchmarks": {
@@ -214,12 +214,12 @@
         "label": "中证500",
         "role": "primary",
         "overall": {
-          "observations": 2837,
+          "observations": 2838,
           "direction_hits": 1509,
-          "direction_hit_rate": 0.53189989,
-          "mean_next_day_return": 0.00006247,
-          "mean_directional_return": 0.00131386,
-          "median_next_day_return": 0.00058343
+          "direction_hit_rate": 0.53171247,
+          "mean_next_day_return": 0.00005931,
+          "mean_directional_return": 0.00131025,
+          "median_next_day_return": 0.00057949
         },
         "state_ordering": {
           "published": true,
@@ -254,12 +254,12 @@
             "level": 0,
             "label": "看平",
             "published": true,
-            "observations": 1017,
+            "observations": 1018,
             "direction_hits": 523,
-            "direction_hit_rate": 0.51425762,
-            "mean_next_day_return": 0.00014088,
-            "mean_directional_return": 0.00014088,
-            "median_next_day_return": 0.00051704
+            "direction_hit_rate": 0.51375246,
+            "mean_next_day_return": 0.00013198,
+            "mean_directional_return": 0.00013198,
+            "median_next_day_return": 0.00051376
           },
           {
             "level": 1,
@@ -398,12 +398,12 @@
           {
             "year": 2026,
             "published": true,
-            "observations": 231,
+            "observations": 232,
             "direction_hits": 120,
-            "direction_hit_rate": 0.51948052,
-            "mean_next_day_return": -0.00050375,
-            "mean_directional_return": 0.00164258,
-            "median_next_day_return": -0.00012574
+            "direction_hit_rate": 0.51724138,
+            "mean_next_day_return": -0.00054005,
+            "mean_directional_return": 0.00159703,
+            "median_next_day_return": -0.00012718
           }
         ]
       },
@@ -411,12 +411,12 @@
         "label": "沪深300",
         "role": "secondary",
         "overall": {
-          "observations": 2837,
+          "observations": 2838,
           "direction_hits": 1487,
-          "direction_hit_rate": 0.52414522,
-          "mean_next_day_return": 0.00004013,
-          "mean_directional_return": 0.00099512,
-          "median_next_day_return": 0.00018191
+          "direction_hit_rate": 0.52396054,
+          "mean_next_day_return": 0.00003996,
+          "mean_directional_return": 0.00099461,
+          "median_next_day_return": 0.00017817
         },
         "state_ordering": {
           "published": true,
@@ -451,12 +451,12 @@
             "level": 0,
             "label": "看平",
             "published": true,
-            "observations": 1017,
+            "observations": 1018,
             "direction_hits": 514,
-            "direction_hit_rate": 0.50540806,
-            "mean_next_day_return": 0.00037014,
-            "mean_directional_return": 0.00037014,
-            "median_next_day_return": 0.00017443
+            "direction_hit_rate": 0.50491159,
+            "mean_next_day_return": 0.00036932,
+            "mean_directional_return": 0.00036932,
+            "median_next_day_return": 0.00016018
           },
           {
             "level": 1,
@@ -595,12 +595,12 @@
           {
             "year": 2026,
             "published": true,
-            "observations": 231,
+            "observations": 232,
             "direction_hits": 121,
-            "direction_hit_rate": 0.52380952,
-            "mean_next_day_return": -0.00065607,
-            "mean_directional_return": 0.00107897,
-            "median_next_day_return": -0.00044922
+            "direction_hit_rate": 0.52155172,
+            "mean_next_day_return": -0.00065523,
+            "mean_directional_return": 0.00107233,
+            "median_next_day_return": -0.00045504
           }
         ]
       },
@@ -608,12 +608,12 @@
         "label": "中证1000",
         "role": "secondary",
         "overall": {
-          "observations": 2837,
+          "observations": 2838,
           "direction_hits": 1499,
-          "direction_hit_rate": 0.52837504,
-          "mean_next_day_return": 0.00000401,
-          "mean_directional_return": 0.00141862,
-          "median_next_day_return": 0.00086168
+          "direction_hit_rate": 0.52818887,
+          "mean_next_day_return": -1.4e-7,
+          "mean_directional_return": 0.00141397,
+          "median_next_day_return": 0.00084812
         },
         "state_ordering": {
           "published": true,
@@ -648,12 +648,12 @@
             "level": 0,
             "label": "看平",
             "published": true,
-            "observations": 1017,
+            "observations": 1018,
             "direction_hits": 529,
-            "direction_hit_rate": 0.52015733,
-            "mean_next_day_return": 0.00006345,
-            "mean_directional_return": 0.00006345,
-            "median_next_day_return": 0.00043247
+            "direction_hit_rate": 0.51964637,
+            "mean_next_day_return": 0.00005181,
+            "mean_directional_return": 0.00005181,
+            "median_next_day_return": 0.00042297
           },
           {
             "level": 1,
@@ -792,12 +792,12 @@
           {
             "year": 2026,
             "published": true,
-            "observations": 231,
+            "observations": 232,
             "direction_hits": 119,
-            "direction_hit_rate": 0.51515152,
-            "mean_next_day_return": -0.00076996,
-            "mean_directional_return": 0.00166969,
-            "median_next_day_return": 0.00060349
+            "direction_hit_rate": 0.51293103,
+            "mean_next_day_return": -0.00081742,
+            "mean_directional_return": 0.00161172,
+            "median_next_day_return": 0.00054805
           }
         ]
       },
@@ -805,12 +805,12 @@
         "label": "中证2000",
         "role": "secondary",
         "overall": {
-          "observations": 2837,
+          "observations": 2838,
           "direction_hits": 1535,
-          "direction_hit_rate": 0.5410645,
-          "mean_next_day_return": 0.00017137,
-          "mean_directional_return": 0.00139378,
-          "median_next_day_return": 0.00144503
+          "direction_hit_rate": 0.54087385,
+          "mean_next_day_return": 0.00016849,
+          "mean_directional_return": 0.00139046,
+          "median_next_day_return": 0.00142622
         },
         "state_ordering": {
           "published": true,
@@ -845,12 +845,12 @@
             "level": 0,
             "label": "看平",
             "published": true,
-            "observations": 1017,
+            "observations": 1018,
             "direction_hits": 563,
-            "direction_hit_rate": 0.55358899,
-            "mean_next_day_return": 0.00014714,
-            "mean_directional_return": 0.00014714,
-            "median_next_day_return": 0.0014966
+            "direction_hit_rate": 0.55304519,
+            "mean_next_day_return": 0.00013912,
+            "mean_directional_return": 0.00013912,
+            "median_next_day_return": 0.00147187
           },
           {
             "level": 1,
@@ -989,12 +989,12 @@
           {
             "year": 2026,
             "published": true,
-            "observations": 231,
+            "observations": 232,
             "direction_hits": 127,
-            "direction_hit_rate": 0.54978355,
-            "mean_next_day_return": -0.00074183,
-            "mean_directional_return": 0.00163133,
-            "median_next_day_return": 0.00053537
+            "direction_hit_rate": 0.54741379,
+            "mean_next_day_return": -0.00077319,
+            "mean_directional_return": 0.00158974,
+            "median_next_day_return": 0.00050001
           }
         ]
       },
@@ -1002,12 +1002,12 @@
         "label": "上证指数",
         "role": "secondary",
         "overall": {
-          "observations": 2837,
-          "direction_hits": 1492,
-          "direction_hit_rate": 0.52590765,
-          "mean_next_day_return": 0.00001678,
-          "mean_directional_return": 0.00094343,
-          "median_next_day_return": 0.00043986
+          "observations": 2838,
+          "direction_hits": 1493,
+          "direction_hit_rate": 0.5260747,
+          "mean_next_day_return": 0.00001714,
+          "mean_directional_return": 0.00094346,
+          "median_next_day_return": 0.00044228
         },
         "state_ordering": {
           "published": true,
@@ -1042,12 +1042,12 @@
             "level": 0,
             "label": "看平",
             "published": true,
-            "observations": 1017,
-            "direction_hits": 530,
-            "direction_hit_rate": 0.52114061,
-            "mean_next_day_return": 0.00033243,
-            "mean_directional_return": 0.00033243,
-            "median_next_day_return": 0.00039146
+            "observations": 1018,
+            "direction_hits": 531,
+            "direction_hit_rate": 0.521611,
+            "mean_next_day_return": 0.00033311,
+            "mean_directional_return": 0.00033311,
+            "median_next_day_return": 0.00039504
           },
           {
             "level": 1,
@@ -1186,12 +1186,12 @@
           {
             "year": 2026,
             "published": true,
-            "observations": 231,
-            "direction_hits": 121,
-            "direction_hit_rate": 0.52380952,
-            "mean_next_day_return": -0.00041473,
-            "mean_directional_return": 0.00117121,
-            "median_next_day_return": 0.00051424
+            "observations": 232,
+            "direction_hits": 122,
+            "direction_hit_rate": 0.52586207,
+            "mean_next_day_return": -0.00040853,
+            "mean_directional_return": 0.00117058,
+            "median_next_day_return": 0.00053814
           }
         ]
       }
@@ -1209,6 +1209,25 @@
     "records": []
   },
   "records": [
+    {
+      "commitment": {
+        "schema_version": "2.0",
+        "sequence": 73,
+        "previous_commitment": "sha256:d9670c90eed9a6832f3224dbaea9f9e0cdbb093d81dd5c9e36de0ce0cf61496d",
+        "source": "signal_db.public.jq_time_series_signal_daily:ret_trend_lev_ma_5level_calendar@3.2#98bc3197708958de:IC.CFE",
+        "as_of_trade_date": "2026-12-18",
+        "prediction_horizon": "next_trading_session",
+        "committed_at": "2026-12-18T20:10:11+08:00",
+        "source_generated_at": "2026-12-18T03:05:11.560Z",
+        "reveal_after_observations": 5,
+        "algorithm": "SHA-256",
+        "canonicalization": "RFC8785-JCS",
+        "commitment": "sha256:538d7e0399a166946d47b3783c5d37515077b9381e9967f5de03e3d350c1f1a0"
+      },
+      "reveal": null,
+      "outcome": null,
+      "corrections": []
+    },
     {
       "commitment": {
         "schema_version": "2.0",
@@ -1300,8 +1319,45 @@
         "canonicalization": "RFC8785-JCS",
         "commitment": "sha256:aaf026f590ee79907d004bfffea88eaf3ae70fc340d5ab644e77c371952278b5"
       },
-      "reveal": null,
-      "outcome": null,
+      "reveal": {
+        "schema_version": "2.0",
+        "sequence": 68,
+        "previous_commitment": "sha256:82550e7eee0bbaea756f02bf748d221b6c1feba6ad0cfbe53d7e6a47542cffe4",
+        "source": "signal_db.public.jq_time_series_signal_daily:ret_trend_lev_ma_5level_calendar@3.2#98bc3197708958de:IC.CFE",
+        "as_of_trade_date": "2026-12-11",
+        "prediction_horizon": "next_trading_session",
+        "committed_at": "2026-12-11T20:10:11+08:00",
+        "source_generated_at": "2026-12-11T03:05:12.932Z",
+        "signal_level": 2,
+        "signal_label": "强多",
+        "nonce": "7566e0663af4d548e905f2d406eebf1aac3ebca764f5b6adf1f39ecc746bf083"
+      },
+      "outcome": {
+        "as_of_trade_date": "2026-12-11",
+        "outcome_trade_date": "2026-12-14",
+        "benchmarks": {
+          "csi500": {
+            "label": "中证500",
+            "return": 0.00549108
+          },
+          "hs300": {
+            "label": "沪深300",
+            "return": 0.00213046
+          },
+          "csi1000": {
+            "label": "中证1000",
+            "return": 0.00616534
+          },
+          "csi2000": {
+            "label": "中证2000",
+            "return": 0.00949672
+          },
+          "sse_composite": {
+            "label": "上证指数",
+            "return": 0.00096167
+          }
+        }
+      },
       "corrections": []
     },
     {
@@ -2083,62 +2139,6 @@
           "sse_composite": {
             "label": "上证指数",
             "return": -0.00499366
-          }
-        }
-      },
-      "corrections": []
-    },
-    {
-      "commitment": {
-        "schema_version": "2.0",
-        "sequence": 53,
-        "previous_commitment": "sha256:d105c0687316920149af40977049c2bf56c8c2e16c61bf93da67c3ea2296eb7b",
-        "source": "signal_db.public.jq_time_series_signal_daily:ret_trend_lev_ma_5level_calendar@3.2#98bc3197708958de:IC.CFE",
-        "as_of_trade_date": "2026-11-13",
-        "prediction_horizon": "next_trading_session",
-        "committed_at": "2026-11-13T20:10:10+08:00",
-        "source_generated_at": "2026-11-13T03:05:06.019Z",
-        "reveal_after_observations": 5,
-        "algorithm": "SHA-256",
-        "canonicalization": "RFC8785-JCS",
-        "commitment": "sha256:5a13170cca1db93a0ad0ff8fc3782b08ce6157f3ef50640abb3d4b25b16899de"
-      },
-      "reveal": {
-        "schema_version": "2.0",
-        "sequence": 53,
-        "previous_commitment": "sha256:d105c0687316920149af40977049c2bf56c8c2e16c61bf93da67c3ea2296eb7b",
-        "source": "signal_db.public.jq_time_series_signal_daily:ret_trend_lev_ma_5level_calendar@3.2#98bc3197708958de:IC.CFE",
-        "as_of_trade_date": "2026-11-13",
-        "prediction_horizon": "next_trading_session",
-        "committed_at": "2026-11-13T20:10:10+08:00",
-        "source_generated_at": "2026-11-13T03:05:06.019Z",
-        "signal_level": 0,
-        "signal_label": "看平",
-        "nonce": "aa3fabec1d3dc018d33cabaf0ed49d4ab114b62deaafb81f60a11074ce39db8e"
-      },
-      "outcome": {
-        "as_of_trade_date": "2026-11-13",
-        "outcome_trade_date": "2026-11-16",
-        "benchmarks": {
-          "csi500": {
-            "label": "中证500",
-            "return": -0.02603206
-          },
-          "hs300": {
-            "label": "沪深300",
-            "return": -0.0090855
-          },
-          "csi1000": {
-            "label": "中证1000",
-            "return": -0.03030236
-          },
-          "csi2000": {
-            "label": "中证2000",
-            "return": -0.03224895
-          },
-          "sse_composite": {
-            "label": "上证指数",
-            "return": -0.00874434
           }
         }
       },
