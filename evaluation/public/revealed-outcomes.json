@@ -1,10 +1,36 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T12:10:13.247Z",
+  "generated_at": "2026-12-25T12:10:15.383Z",
   "methodology": "next_trading_session_price_return",
   "after_the_fact": true,
   "source": "aistk+cn_stock_db",
   "records": [
+    {
+      "as_of_trade_date": "2026-12-18",
+      "outcome_trade_date": "2026-12-21",
+      "benchmarks": {
+        "csi500": {
+          "label": "中证500",
+          "return": 0.01450014
+        },
+        "hs300": {
+          "label": "沪深300",
+          "return": -0.00081189
+        },
+        "csi1000": {
+          "label": "中证1000",
+          "return": 0.0210174
+        },
+        "csi2000": {
+          "label": "中证2000",
+          "return": 0.024211
+        },
+        "sse_composite": {
+          "label": "上证指数",
+          "return": 0.00124871
+        }
+      }
+    },
     {
       "as_of_trade_date": "2026-12-17",
       "outcome_trade_date": "2026-12-18",
@@ -366,32 +392,6 @@
         "sse_composite": {
           "label": "上证指数",
           "return": 0.00266181
-        }
-      }
-    },
-    {
-      "as_of_trade_date": "2026-11-20",
-      "outcome_trade_date": "2026-11-23",
-      "benchmarks": {
-        "csi500": {
-          "label": "中证500",
-          "return": 0.02046426
-        },
-        "hs300": {
-          "label": "沪深300",
-          "return": 0.00094068
-        },
-        "csi1000": {
-          "label": "中证1000",
-          "return": 0.02897871
-        },
-        "csi2000": {
-          "label": "中证2000",
-          "return": 0.03911256
-        },
-        "sse_composite": {
-          "label": "上证指数",
-          "return": 0.00146019
         }
       }
     }
