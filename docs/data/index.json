@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T20:10:11+08:00",
+  "generated_at": "2026-12-28T20:10:11+08:00",
   "source_repository": "https://github.com/sowelswl/suya-market-regime-ledger",
   "privacy": {
     "public_signal_window": 20,
@@ -10,7 +10,7 @@
   "historical_evaluation": {
     "schema_version": "1.0",
     "policy_version": "1.2.0",
-    "generated_at": "2026-12-25T12:10:14.791Z",
+    "generated_at": "2026-12-28T12:10:14.101Z",
     "methodology": "next_trading_session_direction",
     "retrospective": true,
     "privacy": {
@@ -1212,6 +1212,25 @@
     {
       "commitment": {
         "schema_version": "2.0",
+        "sequence": 79,
+        "previous_commitment": "sha256:2695350640bd6a1616a5127c8a8544c9912e9cb82cb5bc5bab5b58efe55d9090",
+        "source": "signal_db.public.jq_time_series_signal_daily:ret_trend_lev_ma_5level_calendar@3.2#98bc3197708958de:IC.CFE",
+        "as_of_trade_date": "2026-12-28",
+        "prediction_horizon": "next_trading_session",
+        "committed_at": "2026-12-28T20:10:11+08:00",
+        "source_generated_at": "2026-12-28T03:05:07.355Z",
+        "reveal_after_observations": 5,
+        "algorithm": "SHA-256",
+        "canonicalization": "RFC8785-JCS",
+        "commitment": "sha256:4b1eb41b004d21cfde91a2624d1f7f9f4a7b1f1f63665687822d934c29b275c5"
+      },
+      "reveal": null,
+      "outcome": null,
+      "corrections": []
+    },
+    {
+      "commitment": {
+        "schema_version": "2.0",
         "sequence": 78,
         "previous_commitment": "sha256:79bd0645c3c702fa8c1c96a1e261a0187cc606fe90ef490857c916c72c085ba6",
         "source": "signal_db.public.jq_time_series_signal_daily:ret_trend_lev_ma_5level_calendar@3.2#98bc3197708958de:IC.CFE",
@@ -1300,8 +1319,45 @@
         "canonicalization": "RFC8785-JCS",
         "commitment": "sha256:78d636c8f4935e79bc8c32ccd388713acb7cc7be9605684216cb93ffd286101a"
       },
-      "reveal": null,
-      "outcome": null,
+      "reveal": {
+        "schema_version": "2.0",
+        "sequence": 74,
+        "previous_commitment": "sha256:538d7e0399a166946d47b3783c5d37515077b9381e9967f5de03e3d350c1f1a0",
+        "source": "signal_db.public.jq_time_series_signal_daily:ret_trend_lev_ma_5level_calendar@3.2#98bc3197708958de:IC.CFE",
+        "as_of_trade_date": "2026-12-21",
+        "prediction_horizon": "next_trading_session",
+        "committed_at": "2026-12-21T20:10:10+08:00",
+        "source_generated_at": "2026-12-21T03:05:06.243Z",
+        "signal_level": 2,
+        "signal_label": "强多",
+        "nonce": "3ea14d7f81b56f22a152f205fdfece01bd186db3604e7c6d5bad747618bc9f9d"
+      },
+      "outcome": {
+        "as_of_trade_date": "2026-12-21",
+        "outcome_trade_date": "2026-12-22",
+        "benchmarks": {
+          "csi500": {
+            "label": "中证500",
+            "return": -0.01318056
+          },
+          "hs300": {
+            "label": "沪深300",
+            "return": -0.0077518
+          },
+          "csi1000": {
+            "label": "中证1000",
+            "return": -0.02018374
+          },
+          "csi2000": {
+            "label": "中证2000",
+            "return": -0.01773655
+          },
+          "sse_composite": {
+            "label": "上证指数",
+            "return": -0.00584947
+          }
+        }
+      },
       "corrections": []
     },
     {
@@ -2083,62 +2139,6 @@
           "sse_composite": {
             "label": "上证指数",
             "return": -0.02026282
-          }
-        }
-      },
-      "corrections": []
-    },
-    {
-      "commitment": {
-        "schema_version": "2.0",
-        "sequence": 59,
-        "previous_commitment": "sha256:6cd8883596f1d46cb91e4720156fc14ea836fa3763291ac642406629c9248e18",
-        "source": "signal_db.public.jq_time_series_signal_daily:ret_trend_lev_ma_5level_calendar@3.2#98bc3197708958de:IC.CFE",
-        "as_of_trade_date": "2026-11-23",
-        "prediction_horizon": "next_trading_session",
-        "committed_at": "2026-11-23T20:10:11+08:00",
-        "source_generated_at": "2026-11-23T03:05:07.452Z",
-        "reveal_after_observations": 5,
-        "algorithm": "SHA-256",
-        "canonicalization": "RFC8785-JCS",
-        "commitment": "sha256:f0eb2c9844bbbe1743f84907d9d460515d77055b9ceff97f126ad564d8b33920"
-      },
-      "reveal": {
-        "schema_version": "2.0",
-        "sequence": 59,
-        "previous_commitment": "sha256:6cd8883596f1d46cb91e4720156fc14ea836fa3763291ac642406629c9248e18",
-        "source": "signal_db.public.jq_time_series_signal_daily:ret_trend_lev_ma_5level_calendar@3.2#98bc3197708958de:IC.CFE",
-        "as_of_trade_date": "2026-11-23",
-        "prediction_horizon": "next_trading_session",
-        "committed_at": "2026-11-23T20:10:11+08:00",
-        "source_generated_at": "2026-11-23T03:05:07.452Z",
-        "signal_level": 1,
-        "signal_label": "弱多",
-        "nonce": "f02ef8244f1e4ace4e74a3479b858b846c729f6c17dbfc8114ef523708273ffc"
-      },
-      "outcome": {
-        "as_of_trade_date": "2026-11-23",
-        "outcome_trade_date": "2026-11-24",
-        "benchmarks": {
-          "csi500": {
-            "label": "中证500",
-            "return": -0.00270191
-          },
-          "hs300": {
-            "label": "沪深300",
-            "return": 0.00139707
-          },
-          "csi1000": {
-            "label": "中证1000",
-            "return": -0.00228996
-          },
-          "csi2000": {
-            "label": "中证2000",
-            "return": 0.00232823
-          },
-          "sse_composite": {
-            "label": "上证指数",
-            "return": 0.00266181
           }
         }
       },
